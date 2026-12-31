@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+ body{
+     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGRsr68Sf9rSb6IHbGZVryRrrWtn4_K9fv4bWJeNHUng&s=10);
+ }
+form {
+    max-width: 700px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+textarea {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #323946;
+    color: white;
+    outline: none;
+    font-size: 16px;
+}
+ button {
+    align-self: center;
+    background-color:lightgrey;
+    border-radius: 20px;
+    /* padding: 10px; */
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 0 15px #00eeff;
+    transition: 0.3s;
+}
+button:hover{
+   background-color: blue;
+   color: aliceblue;
+}
+.heading {
+        font-size: 32px;
+        text-align: center;
+}
+.btn:hover {
+    transform: scale(1.05);
+}
+ </style>
+</head>
+<body>
+     <section id="contact" class="contact">
+        <h2 class="heading">Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name"
+                   placeholder="Your Name" required>
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+            <input type="number" id="Phone"
+                   placeholder="Phone number" required>
+            <textarea id="message" rows="4"
+                      placeholder="Your Message" required></textarea>
+            <button >Send Message</button>
+        </form>
+    </section>
+</body>
+</html>

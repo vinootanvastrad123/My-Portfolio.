@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Personal Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+body {
+    background: #1f242d;
+    color: white;
+}
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    background: #1f242d;
+    padding: 20px 9%;
+    z-index: 100;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    color: #00eeff;
+    font-size: 25px;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.nav-links a:hover {
+    color: #00eeff;
+}
+.menu-icon {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+section {
+    min-height: 100vh;
+    padding: 100px 9% 60px;
+}
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+.home-content {
+    max-width: 600px;
+}
+.home-content h3 {
+    font-size: 28px;
+}
+.home-content h1 {
+    font-size: 55px;
+    margin: 10px 0;
+}
+.home-content h2 {
+    font-size: 30px;
+}
+.home-content span,
+.heading span {
+    color: #00eeff;
+}
+.home-content p {
+    margin: 20px 0;
+    line-height: 1.8;
+    color: #ccc;
+}
+.home-image img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #00eeff;
+    box-shadow: 0 0 30px #00eeff;
+}
+.btn {
+    color: pointer;
+    display: inline-block;
+    background-color: #00eeff;
+    color: #1f242d;
+    padding: 12px 28px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 0 15px #00eeff;
+    transition: 0.3s;
+}
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #ccc;
+}
+.heading {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+.about {
+    background: #323946;
+    text-align: center;
+}
+.about-content {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+}
+.about-content h3 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+.skill-box {
+    background: #323946;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.skill-box:hover {
+    border: 2px solid #00eeff;
+    transform: translateY(-10px);
+}
+.skill-box i {
+    color: #00eeff;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+.skill-box p {
+    color: #ccc;
+    margin-top: 10px;
+}
+.projects {
+    background: #323946;
+}
+.projects-container {
+    grid-template-columns: repeat(3, 1fr);
+}
+.project-box {
+    background: #1f242d;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+.project-box img {
+    width: 100%;
+    border-radius: 10px;
+}
+.project-box h3 {
+    margin: 15px 0;
+}
+.project-box p {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+.project-btn {
+    display: inline-block;
+    color: #00eeff;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+.contact form {
+    max-width: 700px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.contact textarea {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #323946;
+    color: white;
+    outline: none;
+    font-size: 16px;
+}
+.contact button {
+    align-self: center;
+}
+footer {
+    text-align: center;
+    background: #323946;
+    padding: 25px;
+    color: #ccc;
+}
+button{
+    background-color: aquamarine;
+    padding: 10px;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: aqua;
+    padding: 10px;
+    border-radius: 10px;
+}
+.skills-container{
+    display: flex;
+    gap: 50px;
+    padding-left: 200px;
+}
+    </style>
+</head>
+<body> 
+<header>
+   <nav class="navbar">
+     <h2 class="logo">MyPortfolio.</h2>
+     <ul class="nav-links" id="navLinks">
+       <li><a href="#home">Home</a></li>
+       <li><a href="#about">About</a></li>
+       <li><a href="#skills">Skills</a></li>
+       <li><a href="#projects">Projects</a></li>
+       <li><a href="#contact">Contact</a></li>
+     </ul>
+     <i class="fa-solid fa-bars menu-icon"
+        onclick="toggleMenu()"></i>
+    </nav>
+</header>
+    <section id="home" class="home">
+        <div class="home-content">
+            <h3>Hello, I'm</h3>
+            <h1>Vinootan</h1>
+            <h2>I'm a <span>Web Developer</span> </h2>
+            <p>
+                Welcome to my personal portfolio website.
+                I love creating modern websites and learning new technologies.
+            </p>
+            <div class="social-icons">
+                <a href="https://github.com/vinootanvastrad123" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/Vinootan Vastrad" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="https://www.instagram.com/_vinootan_33v?gwpx=MW42ejhpcTRoNXc4Nw==" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+            <a href="#contact" class="btn">Hire Me</a>
+        </div>
+        <div class="home-image">
+            <img src="images (3).jpg">
+        </div>
+    </section>
+    <section id="about" class="about">
+        <h2 class="heading">About <span>Me</span></h2>
+        <div class="about-content">
+            <h3>Web Developer & Designer</h3>
+            <p>
+                Hi! I am a passionate developer interested in
+                web development, programming, and technology.
+                I enjoy building creative and user-friendly websites.
+                My goal is to improve my skills and work on exciting projects.
+            </p>
+        </div>
+    </section>
+    <section id="skills" class="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <i class="fa-brands fa-html5"></i>
+                <h3>HTML</h3>
+                <p>Web page structure</p>              
+            </div>
+            <div class="skill-box">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h3>CSS</h3>
+                <p>Web page styling</p>             
+            </div>
+            <div class="skill-box">
+                <i class="fa-brands fa-js"></i>
+                <h3>JavaScript</h3>
+                <p>Interactive websites</p>         
+            </div>
+            <div class="skill-box">
+                <i class="fa-brands fa-python"></i>
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="projects">
+        <h2 class="heading">My <span>Projects</span></h2>
+        <div class="projects-container">
+            <div class="project-box">
+                <img src="https://placehold.co/600x350/222831/00eeff?text=Portfolio+Website"
+                     alt="Portfolio website">
+                <h3>Portfolio Website</h3>
+                <p>A responsive personal portfolio website.</p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+            <div class="project-box">
+                <img src="https://placehold.co/600x350/222831/00eeff?text=Calculator"
+                 alt="Calculator project">
+                <h3>Calculator</h3>
+                <p>A simple calculator using HTML, CSS and JavaScript.</p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+            <div class="project-box">
+                <img src="https://placehold.co/600x350/222831/00eeff?text=Landing+Page"
+                 alt="Landing page project">
+                <h3>Landing Page</h3>
+                <p>A modern and responsive landing page.</p>
+                <a href="#" class="project-btn">View Project</a>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <form id="contactForm">
+            <input type="text" id="name"
+             placeholder="Your Name" required>
+            <input type="email" id="email"
+            placeholder="Your Email" required>
+            <input type="number" id="subject"
+              placeholder="Phone number" required>
+            <textarea id="message" rows="6"
+             placeholder="Your Message" required></textarea>
+            <button class="btn" onclick="alert('thanks for visiting.')">Send Message</button>
+        </form>
+    </section>
+<footer>
+  <p>© 2026 Your Name | All Rights Reserved.</p>
+</footer>
+</body>
+</html>
